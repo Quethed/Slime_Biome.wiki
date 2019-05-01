@@ -21,3 +21,4 @@ History:
       1: Added a config option to change the rate of slime chest shrines.
       2: The slime torches are now turned off to hide the structure.
     2.3: Slime chest shrines are now made of polished slime blocks.
+    Upcomming: Slime chest shrines now have sloped rooves
