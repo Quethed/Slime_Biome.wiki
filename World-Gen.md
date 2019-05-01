@@ -37,3 +37,29 @@ Steps:
 Structures:
 
 Slime Chest Shrine: basic shrine with a shingled roof and a chest. they have 2 unlit torches.
+
+History:
+    1.0: Added slime biome to world gen as an ore. Back then it had hard slime blocks as 50% of the biome and crystalized slime could spawn anywhere in the biome. in addition it did not scale with non-medium world sizes.
+    2.0:
+      1: Added minibiomes.
+      2: Added oasis.
+      3: Completely rewritten world gen to the modern template.
+      4: Added slime chest shrines made out of slime wood.
+    2.1:
+      1: Doubled the rate of dense slime blocks. It also made the ores more common too.
+      2: Changed the max air bubble size to 10.
+    2.2:
+      1: Added config options to change world gen yourself.
+      2: Removed the X and Y dense slime block bias.
+      3: Slime torches that naturally spawned are now turned off.
+      4: Bug Fix: Slime biome cannot spawn outside of the world causing crashes.
+      5: Slime biome cannot spawn on the forth of the world that the dungeon has.
+      6: Added slime oasis structures.
+      7: Slime Chests can now contain Sticky Repellant.
+    2.3:
+      1: Added a jungle variant to crystalized slime.
+      2: Slime Biome can spawn 1 block closer to the edge of the world.
+      3: Slime chest shrines are now made of polished slime instead of slime wood.
+      4: A new bug has arisen: Slime oasis structures stopped spawning.
+      5: A new bug has arisen: On occasion, the game will crash when it attepts to make slime oasis structures.
+    Upcoming: World gen will now skip the slime oasis structures.
