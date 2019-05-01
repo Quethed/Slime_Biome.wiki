@@ -12,7 +12,7 @@ Something inert
 Something you don't know
 Something boring"
 
-                                                               -Quethed, attached to sticky repellant
+                                                     -Quethed, attached to sticky repellant
 
 Sticky Repellant is a spray bottle that provides immunity to [sticky](https://github.com/Quethed/Slime_Biome/wiki/Buffs-And-Debuffs). Sticky repellant is a [pre-hardmode](https://terraria.gamepedia.com/Pre-Hardmode) item that can be obtained from slime chests.
 
