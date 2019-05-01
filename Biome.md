@@ -83,3 +83,4 @@ History:
     2.3:
       1: Slime biome can spawn 1 block closer to the edge of the world.
       2: Slime chest shrines are now made of polished slime instead of slime wood.
+    Upcoming: Slime chest shrines now have sloped rooves.
