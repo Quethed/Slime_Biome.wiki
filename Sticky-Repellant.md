@@ -23,4 +23,5 @@ Trivia:
     3: Its joke description makes fun of companies in every way possible, because it is a spray bottle like sunscreen.
 
 History:
+
     2.2: Added to the game.
