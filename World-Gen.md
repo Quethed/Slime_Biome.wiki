@@ -40,6 +40,8 @@ Slime Chest Shrine: basic shrine with a shingled roof and a chest. they have 2 u
 
 History:
 
+[Sticky Repellant](https://github.com/Quethed/Slime_Biome/wiki/Sticky-Repellant)
+
     1.0: Added slime biome to world gen as an ore. Back then it had hard slime blocks as 50% of the biome and crystalized slime could spawn anywhere in the biome. in addition it did not scale with non-medium world sizes.
     2.0:
       1: Added minibiomes.
@@ -56,7 +58,7 @@ History:
       4: Bug Fix: Slime biome cannot spawn outside of the world causing crashes.
       5: Slime biome cannot spawn on the forth of the world that the dungeon has.
       6: Added slime oasis structures.
-      7: Slime Chests can now contain [Sticky Repellant](https://github.com/Quethed/Slime_Biome/wiki/Sticky-Repellant).
+      7: Slime Chests can now contain Sticky Repellant.
     2.3:
       1: Added a jungle variant to crystalized slime.
       2: Slime Biome can spawn 1 block closer to the edge of the world.
