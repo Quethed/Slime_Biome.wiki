@@ -39,6 +39,7 @@ Structures:
 Slime Chest Shrine: basic shrine with a shingled roof and a chest. they have 2 unlit torches.
 
 History:
+
     1.0: Added slime biome to world gen as an ore. Back then it had hard slime blocks as 50% of the biome and crystalized slime could spawn anywhere in the biome. in addition it did not scale with non-medium world sizes.
     2.0:
       1: Added minibiomes.
