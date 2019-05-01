@@ -1,5 +1,7 @@
 Slime Biome has 1 debuff: sticky
 
+[Sticky Repellant](https://github.com/Quethed/Slime_Biome/wiki/Sticky-Repellant)
+
     Sticky:
       Duration: -.
       Saves: False.
