@@ -66,5 +66,5 @@ History:
       4: A new bug has arisen: Slime oasis structures stopped spawning.
       5: A new bug has arisen: On occasion, the game will crash when it attepts to make slime oasis structures.
     Upcoming:
-      1: World gen will now skip the slime oasis structures.
-      2: Slime chest shrines now have sloped rooves.
+      1: Fixed the spawn of Slime oasis structures.
+      2: Slime chest shrines and slime oasis structures now have sloped rooves.
