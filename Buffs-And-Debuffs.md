@@ -6,6 +6,7 @@ Slime Biome has 1 debuff: sticky
       Effect: Slows movement and melee speed.
       Obtained: Upon entering slime biome.
       Immunity: Sticky Repellant.
+      Tooltip: "Less Moving Ability".
 
 History:
 
