@@ -3,7 +3,7 @@
                         -Quethed, in ingame world gen.
 
 Slime Biome [WG](https://terraria.gamepedia.com/World) is a circular biome that consists of weak slime blocks, slime 
-blocks, and minibiomes. It spawns the same size as [desert](https://terraria.gamepedia.com/Desert) at 1/25 of the world
+blocks, and minibiomes. It spawns the same size as the [desert](https://terraria.gamepedia.com/Desert) at 1/25 of the world
  length. Infact 1/2 of the reasons why Quethed is developing Slime Biome 2 is because of the world gen change from 1.0. In 
 the center of the biome you will find a void known as the oasis. Slime Biome is always at 2/3 down the world. Slime Biome 
 can never be in the forth of the world that the dungeon is on.
@@ -56,7 +56,7 @@ History:
       4: Bug Fix: Slime biome cannot spawn outside of the world causing crashes.
       5: Slime biome cannot spawn on the forth of the world that the dungeon has.
       6: Added slime oasis structures.
-      7: Slime Chests can now contain Sticky Repellant.
+      7: Slime Chests can now contain [Sticky Repellant](https://github.com/Quethed/Slime_Biome/wiki/Sticky-Repellant).
     2.3:
       1: Added a jungle variant to crystalized slime.
       2: Slime Biome can spawn 1 block closer to the edge of the world.
