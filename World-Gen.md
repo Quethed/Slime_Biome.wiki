@@ -54,7 +54,7 @@ History:
     2.2:
       1: Added config options to change world gen yourself.
       2: Removed the X and Y dense slime block bias.
-      3: Slime torches that naturally spawned are now turned off.
+      3: Slime torches in slime chest shrines are now turned off.
       4: Bug Fix: Slime biome cannot spawn outside of the world causing crashes.
       5: Slime biome cannot spawn on the forth of the world that the dungeon has.
       6: Added slime oasis structures.
