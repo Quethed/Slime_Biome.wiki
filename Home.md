@@ -1,5 +1,7 @@
 Welcome to the Slime Biome wiki!
 
+I already know the page is small
+
 Slime Biome is a mod for [Terraria](https://terraria.gamepedia.com/Terraria_Wiki). It is a mod that adds a new biome to explore.
 
 
